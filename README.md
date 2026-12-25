@@ -57,8 +57,10 @@ The directory layout is already Pages-shaped — `privacy/index.html` serves at
 > it public when you are ready to launch, or deploy the same files to Cloudflare
 > Pages / Netlify, both of which serve private repos for free.
 
-`.nojekyll` is present so Pages serves the files verbatim rather than running them
-through Jekyll.
+`_config.yml` keeps this README and `CLAUDE.md` off the public site. Pages runs the
+repo through Jekyll, which copies every other file verbatim because none of them has
+front matter. **Do not add a `.nojekyll` file**: it turns that step off and publishes
+both again.
 
 ---
 
