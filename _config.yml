@@ -1,0 +1,5 @@
+# Files that live in the repo but must not be served at doromir.com.
+# Only works while there is no .nojekyll file: that switches this step off.
+exclude:
+  - README.md
+  - CLAUDE.md
